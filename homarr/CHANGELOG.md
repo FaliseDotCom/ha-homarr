@@ -7,6 +7,8 @@ version the app contains; see the
 ## 2.15.0
 
 - Homarr 2.15.0. See the [Homarr 2.15.0 release notes](https://github.com/homarr-labs/homarr/releases/tag/v2.15.0).
+- The new Docker controls on app widgets need access to Docker, which this app does not have,
+  so they stay hidden.
 
 ## 2.14.0.1
 
